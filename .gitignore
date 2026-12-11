@@ -1,0 +1,9 @@
+# rodrigo9541 · 2026-10-08
+# Diario de bordo: comecando o projeto. Ignorando os suspeitos de sempre antes
+# que eu commite um .duckdb gigante sem querer (ja aconteceu uma vez, nao pergunta).
+__pycache__/
+*.duckdb
+*.db
+.venv/
+.pytest_cache/
+.ruff_cache/
