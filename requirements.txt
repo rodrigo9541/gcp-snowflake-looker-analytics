@@ -1,0 +1,6 @@
+# rodrigo9541 · 2026-10-09
+# Diario de bordo: dependencias. duckdb pro teste local, snowflake connector pro
+# de verdade. Mantive curtinho de proposito: menos coisa pra dar errado no deploy.
+duckdb
+pytest
+snowflake-connector-python
